@@ -1,0 +1,24 @@
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Segoe UI, Arial, sans-serif", "fontSize": "15px", "primaryColor": "#E3F2FD", "primaryBorderColor": "#1565C0", "primaryTextColor": "#1B2733", "lineColor": "#37474F", "actorBkg": "#FFF3E0", "actorBorder": "#E65100", "noteBkgColor": "#FFFDE7", "noteBorderColor": "#F9A825"}}}%%
+sequenceDiagram
+    participant W as Worker
+    participant G as Agent gateway
+    participant S as Step Functions
+    participant A as Approver via SSO
+    participant E as Enterprise API
+
+    W->>G: proposed change_case_fees call
+    G->>G: check sender, tool, budget, kill switch
+    alt discount above approval threshold
+        G->>S: start approval for exact message, tool, parameters
+        S->>A: request approval
+        A->>S: authenticated approve or refuse
+        S->>G: decision bound to the operation
+    end
+    alt approved or below threshold
+        G->>E: call with scoped credentials and idempotency key
+        E->>G: confirmed result or error
+        G->>W: result
+        W->>W: build threaded reply from confirmed results
+    else refused or expired
+        G->>W: needs_approval, nothing executed
+    end

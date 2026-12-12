@@ -1,0 +1,21 @@
+MIME-Version: 1.0
+Date: Mon, 21 Jul 2025 16:37:26 +0100
+References: <CAL7WVL2gp7Z7bi8EHqWN7b94JEURzomBGoFfw1+j8_0m2UGtrA@mail.gmail.com>
+In-Reply-To: <CAL7WVL2gp7Z7bi8EHqWN7b94JEURzomBGoFfw1+j8_0m2UGtrA@mail.gmail.com>
+Message-ID: <CAL7WVL3pzjZg7n_gcZYpLHuxO9+iD6a6APjZr5=+DLPQ_z8Oqg@mail.gmail.com>
+Subject: Re:
+From: Jon Doe <jon@example.com>
+To: jon@example.com
+Content-Type: multipart/alternative; boundary="000000000000b2b4fd063a7240e6"
+
+--000000000000b2b4fd063a7240e6
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+I have discounted Project Important (Case ID 123) by 20%, it is now =C2=A38=
+0,000
+
+On Mon, 21 Jul 2025 at 16:36, Jon Doe <jon@example.com> wrote:
+
+> discount case 123 by 20%
+>

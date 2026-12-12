@@ -1,0 +1,14 @@
+MIME-Version: 1.0
+Date: Mon, 21 Jul 2025 16:36:57 +0100
+Message-ID: <CAL7WVL2gp7Z7bi8EHqWN7b94JEURzomBGoFfw1+j8_0m2UGtrA@mail.gmail.com>
+Subject: 
+From: Jon Doe <jon@example.com>
+To: jon@example.com
+Content-Type: multipart/alternative; boundary="000000000000066bd9063a723f07"
+
+--000000000000066bd9063a723f07
+Content-Type: text/plain; charset="UTF-8"
+
+discount case 123 by 20%
+
+--000000000000066bd9063a723f07
